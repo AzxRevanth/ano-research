@@ -2,7 +2,7 @@
 
 **End-to-end smart meter anomaly detection and diagnosis on the AMPds2 dataset.**
 
-AnoResearch is a two-stage machine learning framework. Stage 1 flags anomalous 15-minute windows with an unsupervised NMF novelty detector. Stage 2 removes likely false alarms and groups the remaining alarms into diagnosed anomaly families using graph clustering.
+AnoResearch is a two-stage machine learning framework.Stage 1 flags anomalous 15-minute windows with an unsupervised NMF novelty detector. Stage 2 removes likely false alarms and groups the remaining alarms into diagnosed anomaly families using graph clustering.
 
 - **Data:** AMPds2, 5,856 observation windows, 830 features, 14 labeled anomaly types
 - **Stage 1 goal:** detect anomalies while minimizing false alarms and maximizing PR-AUC
